@@ -1,0 +1,229 @@
+.overlayBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(17, 17, 17, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1.5rem;
+  backdrop-filter: blur(4px);
+}
+
+.overlayContent {
+  background-color: #F7F7F5;
+  border-radius: 16px;
+  overflow: hidden;
+  max-width: 600px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.overlayImage {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  overflow: hidden;
+  background-color: #e0e0e0;
+}
+
+.overlayImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlayText {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.overlayName {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.2;
+}
+
+.overlayRole {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #6E6E6E;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.01em;
+}
+
+.overlayDetails {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #999999;
+  margin: 0 0 1.5rem 0;
+}
+
+.bioSection {
+  margin-bottom: 1.5rem;
+}
+
+.bio {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.quoteSection {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding-top: 1.5rem;
+}
+
+.quote {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #111111;
+  line-height: 1.6;
+  margin: 0;
+  font-style: italic;
+}
+
+.closeButton {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #111111;
+  cursor: pointer;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.closeButton:hover {
+  opacity: 1;
+}
+
+/* Scrollbar styling */
+.overlayContent::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overlayContent::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.overlayContent::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.overlayContent::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .overlayContent {
+    grid-template-columns: 1fr;
+    max-height: 90vh;
+  }
+
+  .overlayImage {
+    min-height: 300px;
+  }
+
+  .overlayText {
+    padding: 1.5rem;
+  }
+
+  .overlayName {
+    font-size: 1.3rem;
+  }
+
+  .overlayRole {
+    font-size: 0.95rem;
+  }
+
+  .bio {
+    font-size: 0.9rem;
+  }
+
+  .quote {
+    font-size: 0.85rem;
+  }
+
+  .closeButton {
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .overlayBackdrop {
+    padding: 1rem;
+  }
+
+  .overlayContent {
+    border-radius: 12px;
+    max-height: 85vh;
+  }
+
+  .overlayImage {
+    min-height: 250px;
+  }
+
+  .overlayText {
+    padding: 1.25rem;
+  }
+
+  .overlayName {
+    font-size: 1.15rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .overlayRole {
+    font-size: 0.9rem;
+  }
+
+  .overlayDetails {
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .bioSection {
+    margin-bottom: 1rem;
+  }
+
+  .bio {
+    font-size: 0.85rem;
+  }
+
+  .quoteSection {
+    padding-top: 1rem;
+  }
+
+  .quote {
+    font-size: 0.8rem;
+  }
+}

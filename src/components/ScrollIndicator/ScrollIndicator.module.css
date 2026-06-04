@@ -1,0 +1,27 @@
+.scrollIndicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+  margin: 3rem 0;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: #111111;
+  font-weight: 700;
+  opacity: 0.6;
+  cursor: default;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .scrollIndicator {
+    padding: 1.5rem 0;
+    margin: 2rem 0;
+  }
+
+  .arrow {
+    font-size: 1.25rem;
+  }
+}

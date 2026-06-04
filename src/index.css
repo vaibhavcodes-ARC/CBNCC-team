@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer utilities {
+  .carousel-container {
+    perspective: 2000px;
+    overflow: hidden;
+    width: 100%;
+    padding: 100px 0;
+  }
+  .carousel-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 40s linear infinite;
+    transform-style: preserve-3d;
+  }
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .carousel-track:hover {
+    animation-play-state: paused;
+  }
+  
+  /* Curved perspective style for items */
+  .curved-item {
+    width: 280px;
+    margin: 0 20px;
+    transition: all 0.5s ease;
+    transform-style: preserve-3d;
+  }
+  
+  .ghost-border {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .team-card:hover .overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* Custom scrollbar for pure BW look */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #fff;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
