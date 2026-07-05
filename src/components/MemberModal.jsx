@@ -37,6 +37,8 @@ const MemberModal = ({ member, onClose }) => {
                 src={member.image}
                 alt={member.name}
                 className="w-full h-full object-cover grayscale opacity-90"
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent md:bg-gradient-to-r md:from-transparent md:to-black/10" />
             </div>

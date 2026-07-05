@@ -55,7 +55,7 @@ export const techTeam = [
     role: "Tech Team",
     course: "B.Tech",
     batch: "2024-28",
-    photo: "/members/shaquiba.jpg",
+    photo: "/members/shaquiba-naaz.jpg",
     bio: "DevOps engineer ensuring seamless deployments and reliability.",
     quote: "Infrastructure is the silent hero of every successful product."
   }

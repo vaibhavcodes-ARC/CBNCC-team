@@ -48,7 +48,7 @@ const TeamPage = () => {
           {/* ReactBits Circular Gallery */}
           <div className="w-full h-[600px] mt-8 relative opacity-0 animate-[fadeIn_1.5s_ease-out_forwards]">
             <CircularGallery
-              items={coreCouncil.map(m => ({ image: m.image, text: m.name, subText: m.role, id: m.id }))}
+              items={coreCouncil.map(m => ({ image: m.image, text: '', subText: '', id: m.id }))}
               bend={2.5}
               textColor="#ffffff"
               borderRadius={0.04}
